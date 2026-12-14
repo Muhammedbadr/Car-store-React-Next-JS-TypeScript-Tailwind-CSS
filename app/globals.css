@@ -2,11 +2,11 @@
 @import "tailwindcss";
 @config "../tailwind.config.js";
 
-* {
-  margin: 0;
-  padding: 0;
-  box-sizing: border-box;
-  font-family: "Manrope", sans-serif;
+@layer base {
+  * {
+    box-sizing: border-box;
+    font-family: "Manrope", sans-serif;
+  }
 }
 
 /* START: General styles */
